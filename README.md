@@ -19,7 +19,7 @@ Edit `run_test.py` to swap providers:
 # NovAI (DeepSeek, Qwen, Doubao, etc.)
 BASE_URL = "https://aiapi-pro.com/v1"
 API_KEY = "nvai-your-key-here"
-MODEL = "deepseek-v4-flash"
+MODEL = "deepseek-v4-flash"             # or qwen-plus, doubao-seed-2.0-lite
 
 # OpenAI
 BASE_URL = "https://api.openai.com/v1"
@@ -47,7 +47,7 @@ See `test_prompts.py` for the full list.
 
 | Rank | API | Total cost (50 prompts) | Avg quality |
 |---|---|---|---|
-| 1 | NovAI / Qwen3-Plus | $0.011 | 3.9/5 |
+| 1 | NovAI / Qwen-Plus | $0.011 | 3.9/5 |
 | 2 | NovAI / DeepSeek V4 Flash | $0.019 | 4.1/5 |
 | 3 | DeepSeek (official) V4 Flash | $0.019 | 4.1/5 |
 | 4 | Google Gemini 3.1 Flash | $0.027 | 3.8/5 |
